@@ -1,0 +1,6 @@
+{
+  "name": "Arte Terapia Emocional",
+  "description": "Herramienta digital de arte terapia para el autocuidado, expresión creativa y educación emocional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
