@@ -502,11 +502,17 @@ export default function App() {
             </button>
 
             <div className="flex flex-col items-center gap-1.5 text-center px-4">
-              <div className="w-10 h-10 rounded-full bg-teal-600/10 flex items-center justify-center text-teal-850 shadow-3xs mb-1">
-                <Smartphone className="w-5.5 h-5.5 text-teal-700" />
-              </div>
-              <h4 className="text-base md:text-lg font-bold text-stone-900 font-serif leading-tight">
-                ¡Arte Terapia desde tú célular con App directa!
+              <img
+                src="/src/assets/images/download_app_icon_1780587860083.png"
+                alt="Arte Terapia Icono de Descarga"
+                referrerPolicy="no-referrer"
+                className="w-16 h-16 object-cover rounded-2xl border border-stone-200/90 shadow-md mb-1 hover:scale-105 transition duration-300"
+              />
+              <span className="text-[10px] font-bold text-amber-700 tracking-widest uppercase bg-amber-50 border border-amber-200 px-20 py-0.5 rounded-full mt-1.5 leading-none">
+                App Oficial para PC y Celulares
+              </span>
+              <h4 className="text-base md:text-lg font-bold text-stone-900 font-serif leading-tight mt-1">
+                ¡Arte Terapia desde tu celular con App directa!
               </h4>
               <p className="text-xs text-stone-600 font-sans max-w-xl leading-normal">
                 Instala este portal interactivo de autocuidado directamente en tu teléfono o tableta. Accede al instante con mayor comodidad y disfruta de un espacio de expresión creativo a pantalla completa.
@@ -593,13 +599,10 @@ export default function App() {
           
           {/* App Logo and Companion Badge */}
           <div className="flex flex-col items-center sm:items-start cursor-pointer group" onClick={() => { setActiveTab('welcome'); handleBackToEmotions(); }}>
-            <div className="flex items-center gap-2.5">
-              <img
-                src="/src/assets/images/logo_arte_terapia_1780587279570.png"
-                alt="Logo Arte Terapia Emocional"
-                referrerPolicy="no-referrer"
-                className="w-10 h-10 object-cover rounded-full border border-stone-200/80 shadow-xs group-hover:scale-105 transition duration-300"
-              />
+            <div className="flex items-center gap-2">
+              <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-teal-500 to-amber-400 flex items-center justify-center text-white font-serif shadow-sm group-hover:scale-105 transition duration-300">
+                <Palette className="w-5 h-5 text-white stroke-[2.25]" />
+              </div>
               <h1 className="text-xl font-bold font-serif tracking-tight text-stone-900 group-hover:text-teal-800 transition duration-300">Arte Terapia Emocional</h1>
             </div>
             <p className="text-[10px] text-stone-500 font-medium tracking-wider uppercase mt-1">
@@ -679,14 +682,11 @@ export default function App() {
             
             {/* Animated splash symbol */}
             <div className="relative w-24 h-24 flex items-center justify-center">
-              <div className="absolute inset-0 bg-teal-100 rounded-full blur-xl opacity-65 animate-pulse" />
+              <div className="absolute inset-0 bg-teal-100 rounded-full blur-xl opacity-60 animate-pulse" />
               <div className="absolute inset-2 bg-amber-100 rounded-full blur-md opacity-75" />
-              <img
-                src="/src/assets/images/logo_arte_terapia_1780587279570.png"
-                alt="Arte Terapia Logo Splasher"
-                referrerPolicy="no-referrer"
-                className="relative w-18 h-18 rounded-3xl bg-white shadow-lg border border-stone-100/90 object-cover"
-              />
+              <div className="relative w-16 h-16 rounded-3xl bg-white shadow-md border border-stone-100 flex items-center justify-center text-teal-600">
+                <Palette className="w-8 h-8 stroke-[1.75]" />
+              </div>
               <Sparkles className="absolute -top-1 -right-1 w-5 h-5 text-amber-500 animate-bounce" />
             </div>
 
