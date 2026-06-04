@@ -592,12 +592,15 @@ export default function App() {
         <div className="max-w-6xl mx-auto px-4 md:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
           
           {/* App Logo and Companion Badge */}
-          <div className="flex flex-col items-center sm:items-start cursor-pointer" onClick={() => { setActiveTab('welcome'); handleBackToEmotions(); }}>
-            <div className="flex items-center gap-2">
-              <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-teal-500 to-amber-400 flex items-center justify-center text-white font-serif shadow-sm">
-                <Palette className="w-5 h-5 text-white stroke-[2.25]" />
-              </div>
-              <h1 className="text-xl font-bold font-serif tracking-tight text-stone-900">Arte Terapia Emocional</h1>
+          <div className="flex flex-col items-center sm:items-start cursor-pointer group" onClick={() => { setActiveTab('welcome'); handleBackToEmotions(); }}>
+            <div className="flex items-center gap-2.5">
+              <img
+                src="/src/assets/images/logo_arte_terapia_1780587279570.png"
+                alt="Logo Arte Terapia Emocional"
+                referrerPolicy="no-referrer"
+                className="w-10 h-10 object-cover rounded-full border border-stone-200/80 shadow-xs group-hover:scale-105 transition duration-300"
+              />
+              <h1 className="text-xl font-bold font-serif tracking-tight text-stone-900 group-hover:text-teal-800 transition duration-300">Arte Terapia Emocional</h1>
             </div>
             <p className="text-[10px] text-stone-500 font-medium tracking-wider uppercase mt-1">
               Guía Digital de Autocuidado · <span className="text-amber-600 font-semibold">150 Técnicas</span>
@@ -676,11 +679,14 @@ export default function App() {
             
             {/* Animated splash symbol */}
             <div className="relative w-24 h-24 flex items-center justify-center">
-              <div className="absolute inset-0 bg-teal-100 rounded-full blur-xl opacity-60 animate-pulse" />
+              <div className="absolute inset-0 bg-teal-100 rounded-full blur-xl opacity-65 animate-pulse" />
               <div className="absolute inset-2 bg-amber-100 rounded-full blur-md opacity-75" />
-              <div className="relative w-16 h-16 rounded-3xl bg-white shadow-md border border-stone-100 flex items-center justify-center text-teal-600">
-                <Palette className="w-8 h-8 stroke-[1.75]" />
-              </div>
+              <img
+                src="/src/assets/images/logo_arte_terapia_1780587279570.png"
+                alt="Arte Terapia Logo Splasher"
+                referrerPolicy="no-referrer"
+                className="relative w-18 h-18 rounded-3xl bg-white shadow-lg border border-stone-100/90 object-cover"
+              />
               <Sparkles className="absolute -top-1 -right-1 w-5 h-5 text-amber-500 animate-bounce" />
             </div>
 
