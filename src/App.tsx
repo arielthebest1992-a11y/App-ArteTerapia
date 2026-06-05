@@ -503,7 +503,7 @@ export default function App() {
 
             <div className="flex flex-col items-center gap-1.5 text-center px-4">
               <img
-                src="/src/assets/images/download_app_icon_1780587860083.png"
+                src="/src/assets/images/gratitude_heart_icon_1780622333790.png"
                 alt="Arte Terapia Icono de Descarga"
                 referrerPolicy="no-referrer"
                 className="w-16 h-16 object-cover rounded-2xl border border-stone-200/90 shadow-md mb-1 hover:scale-105 transition duration-300"
@@ -599,10 +599,13 @@ export default function App() {
           
           {/* App Logo and Companion Badge */}
           <div className="flex flex-col items-center sm:items-start cursor-pointer group" onClick={() => { setActiveTab('welcome'); handleBackToEmotions(); }}>
-            <div className="flex items-center gap-2">
-              <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-teal-500 to-amber-400 flex items-center justify-center text-white font-serif shadow-sm group-hover:scale-105 transition duration-300">
-                <Palette className="w-5 h-5 text-white stroke-[2.25]" />
-              </div>
+            <div className="flex items-center gap-2.5">
+              <img
+                src="/src/assets/images/gratitude_heart_icon_1780622333790.png"
+                alt="Logo Arte Terapia Emocional"
+                referrerPolicy="no-referrer"
+                className="w-9 h-9 object-cover rounded-full border border-stone-250 shadow-xs group-hover:scale-105 transition duration-300"
+              />
               <h1 className="text-xl font-bold font-serif tracking-tight text-stone-900 group-hover:text-teal-800 transition duration-300">Arte Terapia Emocional</h1>
             </div>
             <p className="text-[10px] text-stone-500 font-medium tracking-wider uppercase mt-1">
@@ -684,9 +687,12 @@ export default function App() {
             <div className="relative w-24 h-24 flex items-center justify-center">
               <div className="absolute inset-0 bg-teal-100 rounded-full blur-xl opacity-60 animate-pulse" />
               <div className="absolute inset-2 bg-amber-100 rounded-full blur-md opacity-75" />
-              <div className="relative w-16 h-16 rounded-3xl bg-white shadow-md border border-stone-100 flex items-center justify-center text-teal-600">
-                <Palette className="w-8 h-8 stroke-[1.75]" />
-              </div>
+              <img
+                src="/src/assets/images/gratitude_heart_icon_1780622333790.png"
+                alt="Arte Terapia"
+                referrerPolicy="no-referrer"
+                className="relative w-18 h-18 rounded-3xl bg-white shadow-lg border border-stone-200/80 object-cover hover:scale-105 transition duration-300"
+              />
               <Sparkles className="absolute -top-1 -right-1 w-5 h-5 text-amber-500 animate-bounce" />
             </div>
 
